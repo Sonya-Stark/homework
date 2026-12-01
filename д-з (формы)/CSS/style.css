@@ -1,0 +1,39 @@
+body {
+    font-family: sans-serif;
+    
+}
+.label {
+    display: block;
+    width: 200px;
+    margin-bottom: 10px;
+}
+.fieldset {
+    max-width: 250px;
+    padding: 20px;
+    background-color: #f165a9;
+    border-radius: 15px;
+    margin: 50px;
+}
+.textarea {
+resize: vertical;
+min-height: 50px;
+max-height: 200px;
+width: 230px;
+margin-bottom: 10px;
+ background-color: #ed9ac2;
+ border-radius: 5px;
+}
+.input {
+    width: 230px;
+    background-color: #ed9ac2;
+    border-radius: 5px;
+}
+.button {
+    margin-top: 15px;
+    cursor: pointer;
+ background-color: #ed9ac2;
+ border-radius: 8px; 
+}
+.checkbox {
+    cursor: pointer;
+}
